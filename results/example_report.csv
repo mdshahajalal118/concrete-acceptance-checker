@@ -1,0 +1,13 @@
+test_id,date,age_days,strength_mpa,running_avg_mpa,avg_ok,single_ok,chart_signal,expected_low_mpa,expected_high_mpa,vs_model
+T01-7d,2026-01-12,7,24.1,,,,,17.9,27.8,ok
+T02-7d,2026-01-13,7,17.5,,,,,17.9,27.8,LOW
+T01,2026-02-02,28,35.2,,True,True,False,29.6,41.4,ok
+T02,2026-02-03,28,33.8,,True,True,False,29.6,41.4,ok
+T03,2026-02-04,28,36.9,35.300000000000004,True,True,False,29.6,41.4,ok
+T04,2026-02-05,28,34.4,35.03333333333333,True,True,False,29.6,41.4,ok
+T05,2026-02-06,28,31.0,34.1,True,True,False,29.6,41.4,ok
+T06,2026-02-09,28,29.4,31.600000000000005,True,True,False,29.6,41.4,LOW
+T07,2026-02-10,28,25.8,28.733333333333334,False,False,False,29.6,41.4,LOW
+T08,2026-02-11,28,33.1,29.433333333333334,False,True,False,29.6,41.4,ok
+T09,2026-02-12,28,36.0,31.633333333333336,True,True,False,29.6,41.4,ok
+T10,2026-02-13,28,34.7,34.6,True,True,False,29.6,41.4,ok
