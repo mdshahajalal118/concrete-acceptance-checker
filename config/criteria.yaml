@@ -1,0 +1,18 @@
+# Sampling frequency and strength acceptance criteria.
+#
+# IMPORTANT: these defaults follow the pattern of ACI 318 in SI units as the author
+# understands it. They have NOT been checked against a specific edition. Before any
+# real use, set every value from the code edition and the project specification that
+# govern the work. Many public agencies use their own, different criteria.
+
+# --- How often to test (per class of concrete) ---
+volume_per_test_m3: 110        # at least one strength test per this many cubic metres
+area_per_test_m2: 460          # and per this many square metres of slab or wall surface
+tests_per_day: 1               # and at least this many on each day concrete is placed
+minimum_tests: 5               # overall minimum for a project (often waived for small quantities)
+
+# --- Strength acceptance ---
+running_average_count: 3           # every average of this many consecutive tests must be >= f'c
+single_test_shortfall_mpa: 3.5     # no single test more than this below f'c ...
+high_strength_threshold_mpa: 35    # ... when f'c is at or below this value;
+high_strength_shortfall_fraction: 0.10   # above it, no single test more than this fraction below f'c
