@@ -1,0 +1,3 @@
+# Example mix with 30% of the cement replaced by slag (kg per m3 of concrete).
+cement,slag,fly_ash,water,superplasticizer,coarse_aggregate,fine_aggregate
+266,114,0,190,4,1000,780

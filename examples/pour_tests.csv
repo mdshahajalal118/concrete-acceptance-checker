@@ -1,0 +1,15 @@
+# ILLUSTRATIVE NUMBERS made up to demonstrate the tool. This is not data from a real project.
+# One row per strength test (the average of its companion cylinders), in the order tested.
+test_id,date,age_days,strength_mpa
+T01-7d,2026-01-12,7,24.1
+T02-7d,2026-01-13,7,17.5
+T01,2026-02-02,28,35.2
+T02,2026-02-03,28,33.8
+T03,2026-02-04,28,36.9
+T04,2026-02-05,28,34.4
+T05,2026-02-06,28,31.0
+T06,2026-02-09,28,29.4
+T07,2026-02-10,28,25.8
+T08,2026-02-11,28,33.1
+T09,2026-02-12,28,36.0
+T10,2026-02-13,28,34.7
